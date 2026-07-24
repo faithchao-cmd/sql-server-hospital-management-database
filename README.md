@@ -1,7 +1,7 @@
 # 🏥 Hospital Management Database
-### A Complete SQL Learning Project
+### A 
 
-> A fully designed and implemented relational database simulating a real-world hospital environment — built from scratch to practise and demonstrate core SQL skills from basic queries all the way through to analytic functions, access control, and schema management.
+>A Microsoft SQL Server database project demonstrating relational database design, T-SQL development, database administration, security, and performance optimization through a real-world hospital management system.
 
 ---
 
