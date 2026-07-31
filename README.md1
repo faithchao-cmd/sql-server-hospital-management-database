@@ -44,4 +44,4 @@ Each directory contains dedicated documentation for its scripts:
 - 📂 **`database/`** – DDL scripts, table definitions, and constraints. See [`database/README.md`](./database/) for schema details.
 - 📂 **`programming/`** – Stored procedures, triggers, and user-defined functions (UDFs). See [`programming/README.md`](./programming/) for business logic.
 - 📂 **`queries/`** – Complex analytics, CTEs, window functions, and views. See [`queries/README.md`](./queries/) for reporting queries.
-- 📂 **`docs/`** – Architectural diagrams (ERD) and execution screenshots.
+- 📂 **`docs/`** –  execution screenshots.
