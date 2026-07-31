@@ -1,45 +1,27 @@
---ADDED TABLES
-CREATE TABLE Departments
-(
-department_id INT PRIMARY KEY,
-dep_name varchar(100),
-location varchar(100),
-phone_nop varchar(20),
-head_doctor_id int
-);
+ insert into Patients values
+(1001, 'Alice',   'Turner',    'F', '1985-04-12', 'A+', '12 Oak Lane',  'BlueCross',    '2020-01-10'),
+(1002, 'Brian',   'Foster',    'M', '1978-09-23', 'O-',  '45 Maple Ave', 'Aetna', '2019-06-15'),
+(1003, 'Carol',   'Simmons',   'F', '1990-12-05', 'B+','88 Pine St',  'UnitedHealth', '2021-03-22'),
+(1004, 'Daniel',  'Hughes',    'M', '1965-07-19', 'AB+',  '200 Cedar Blvd', 'Cigna', '2018-11-30'),
+(1005, 'Elena',   'Vasquez',   'F', '2002-02-28', 'O+',  '9 Birch Court', 'Humana', '2022-05-05'),
+(1006, 'Frank',   'Bell',      'M', '1955-11-11', 'A-', '301 Elm Street', 'Medicare',  '2017-08-18'),
+(1007, 'Grace',   'Murphy',    'F', '1998-06-30', 'B-', '77 Walnut Way', 'BlueCross', '2023-01-02'),
+(1008, 'Henry',   'Collins',   'M', '1973-03-08', 'AB-','55 Spruce Drive', 'Aetna', '2020-09-14'),
+(1009, 'Isabella','Reed',      'F', '2010-08-22', 'A+', '14 Aspen Road',  'Cigna',  '2021-11-11'),
+(1010, 'Jack',    'Morgan',    'M', '1989-01-15', 'O+',  '66 Poplar Pl', 'UnitedHealth', '2019-04-27'),
+(1011, 'Karen',   'Price',     'F', '1960-05-03', 'B+',  '23 Willow Way', 'Medicare', '2016-07-09'),
+(1012, 'Leo',     'Bennett',   'M', '1995-10-17', 'A+',  '99 Sycamore St', 'Humana',  '2022-02-14'),
+(1013, 'Mia',     'Cooper',    'F', '1982-07-29', 'O-',  '400 Chestnut Ave', 'BlueCross',  '2018-12-20'),
+(1014, 'Noah',    'Richardson','M', '2015-11-04', 'AB+',  '18 Magnolia Blvd', 'Aetna', '2023-03-30'),
+(1015, 'Olivia',  'Stewart',   'F', '1970-03-25', 'A-', '500 Redwood Rd', 'Cigna',  '2015-05-05'),
+(1016, 'Paul',    'Sanders',   'M', '1952-08-14', 'O+', '7 Hickory Lane',  'Medicare',  '2014-09-22'),
+(1017, 'Rachel',  'Barnes',    'F', '1993-12-08', 'B+',  '33 Juniper Ct', 'UnitedHealth', '2021-06-16'),
+(1018, 'Samuel',  'Wood',      'M', '1980-04-20', 'A+', '250 Palm Dr',  'Humana', '2020-10-01'),
+(1019, 'Tina',    'Cole',      'F', '2005-09-13', 'O-',  '82 Cypress Ave', 'BlueCross', '2022-08-07'),
+(1020, 'Uma',     'Flores',    'F', '1945-01-30', 'AB-', '11 Laurel Street', 'Medicare', '2013-11-15');
+ 
 
-INSERT INTO Departments VALUES
-('1','Cardiology','Block A','555-1001',101,'Floor 2'),
-('2', 'Neurology','Block A','555-1002',102,'Floor 3'),
-('3','Orthopedics','Block B','555-1003',103,'Floor 1'),
-('4','Pediatrics','Block B','555-1004',104,'Floor 2'),
-('5','Oncology','Block C','555-1005',105,'Floor 1'),
-('6','Emergency','Block A','555-1006',106,'Floor 1'),
-('7','Radiology','Block C','555-1007',107,'Floor 2'),
-('8','General Surgery','Block D','555-1008',108,'Floor 1'),
-('9','Dermatology','Block D','555-1009',109,'Floor 2'),
-('10','Ophthalmology','Block E','555-1010',110,'Floor 1');
-
---added a column
-ALTER TABLE Departments 
-ADD floor_nop varchar (15) ;
-
-CREATE TABLE Doctors 
-(
-doctor_id INT PRIMARY KEY,
-first_name varchar(50),
-last_name varchar(50),
-gender char(1),
-specialization varchar(100),
-department_id int,
-phone_no varchar(20),
-email varchar (100),
-hire_date date,
-salary decimal(10,2),
-years_exp int
-);
-
-INSERT INTO Doctors VALUES
+ INSERT INTO Doctors VALUES
 (101,'James','Harrison','M','Cardiologist',1,'555-2001','j.harrison@hospital.com','2010-03-15','185000.00',16 ),
 (102,'Sarah','Mitchell','F','Neurologist',2,'555-2002','s.mitchell@hospital.com','2012-01-23','175000.00',14 ),
 (103,'David','Ngao','M','Orthopedic Surgeon',3,'555-2003','d.ngao@hospital.com','2008-06-21','195000.00',18 ),
@@ -56,19 +38,30 @@ INSERT INTO Doctors VALUES
 (114,'Mitchelle','Wanjiku','F','Oncologist',5,'555-2014','m.wanjiku@hospital.com','2020-04-01','205000.00',6 ),
 (115,'Chris','Olesapat','M','Orthopedic Surgeon',3,'555-2015','c.olesapat@hospital.com','2016-05-18','185000.00',10 );
 
+insert into nurses values
+	(201, 'Amy',     'Scott',    'F', 1,  '555-4001', 'a.scott@hospital.com',    '2015-02-10', 68000.00, 'Morning'),
+(202, 'Ben',     'Evans',    'M', 2,  '555-4002', 'b.evans@hospital.com',    '2016-08-22', 65000.00, 'Evening'),
+(203, 'Clara',   'Parker',   'F', 3,  '555-4003', 'c.parker@hospital.com',   '2017-05-14', 67000.00, 'Morning'),
+(204, 'Derek',   'Jenkins',  'M', 4,  '555-4004', 'd.jenkins@hospital.com',  '2018-11-30', 64000.00, 'Night'),
+(205, 'Eva',     'King',     'F', 5,  '555-4005', 'e.king@hospital.com',     '2019-03-05', 69000.00, 'Morning'),
+(206, 'Felix',   'Wright',   'M', 6,  '555-4006', 'f.wright@hospital.com',   '2014-07-19', 72000.00, 'Evening'),
+(207, 'Gina',    'Lopez',    'F', 7,  '555-4007', 'g.lopez@hospital.com',    '2020-01-25', 63000.00, 'Night'),
+(208, 'Hank',    'Hill',     'M', 8,  '555-4008', 'h.hill@hospital.com',     '2013-09-08', 70000.00, 'Morning'),
+(209, 'Iris',    'Green',    'F', 9,  '555-4009', 'i.green@hospital.com',    '2021-04-12', 62000.00, 'Evening'),
+(210, 'Jake',    'Baker',    'M', 10, '555-4010', 'j.baker@hospital.com',    '2022-06-18', 61000.00, 'Morning');
+   
+   INSERT INTO Departments VALUES
+('1','Cardiology','Block A','555-1001',101,'Floor 2'),
+('2', 'Neurology','Block A','555-1002',102,'Floor 3'),
+('3','Orthopedics','Block B','555-1003',103,'Floor 1'),
+('4','Pediatrics','Block B','555-1004',104,'Floor 2'),
+('5','Oncology','Block C','555-1005',105,'Floor 1'),
+('6','Emergency','Block A','555-1006',106,'Floor 1'),
+('7','Radiology','Block C','555-1007',107,'Floor 2'),
+('8','General Surgery','Block D','555-1008',108,'Floor 1'),
+('9','Dermatology','Block D','555-1009',109,'Floor 2'),
+('10','Ophthalmology','Block E','555-1010',110,'Floor 1');
 
-CREATE TABLE appointments (
-    appointment_id  INT PRIMARY KEY,
-    patient_id      INT,
-    doctor_id       INT,
-    department_id   INT,
-    appointment_date DATE,
-    appointment_time TIME,
-    reason          VARCHAR(200),
-    status          VARCHAR(20),  -- Scheduled, Completed, Cancelled, No-Show
-    notes           VARCHAR(300)
-);
- 
 INSERT INTO appointments VALUES
 (401, 1001, 101, 1,  '2024-01-08', '09:00:00', 'Chest pain evaluation',           'Completed',  'EKG ordered'),
 (402, 1002, 102, 2,  '2024-01-09', '10:30:00', 'Recurring headaches',             'Completed',  'MRI scheduled'),
@@ -101,18 +94,22 @@ INSERT INTO appointments VALUES
 (429, 1010, 108, 8,  '2024-03-25', '09:00:00', 'Post appendectomy follow-up',     'Completed',  'Recovery on track'),
 (430, 1012, 102, 2,  '2024-03-28', '14:00:00', 'Neurology re-evaluation',         'Scheduled',  NULL);
 
-
-CREATE TABLE admissions (
-    admission_id    INT PRIMARY KEY,
-    patient_id      INT,
-    doctor_id       INT,
-    room_id         INT,
-    admission_date  DATE,
-    discharge_date  DATE,          -- NULL if still admitted
-    diagnosis       VARCHAR(200),
-    condition       VARCHAR(20),   -- Stable, Critical, Fair, Good
-    discharge_notes VARCHAR(300)
-);
+insert into Rooms values
+   (301, '101-A', 'ICU',          1,  1, 1, 2500.00, 'Occupied'),
+(302, '102-A', 'ICU',          2,  1, 1, 2500.00, 'Available'),
+(303, '201-B', 'Private',      3,  2, 1,  800.00, 'Occupied'),
+(304, '202-B', 'Private',      4,  2, 1,  800.00, 'Available'),
+(305, '203-B', 'Semi-Private', 3,  2, 2,  500.00, 'Occupied'),
+(306, '301-C', 'General',      5,  3, 4,  350.00, 'Available'),
+(307, '302-C', 'General',      6,  3, 4,  350.00, 'Occupied'),
+(308, '401-D', 'OR',           8,  4, 1, 3500.00, 'Available'),
+(309, '402-D', 'OR',           8,  4, 1, 3500.00, 'Occupied'),
+(310, '501-E', 'Semi-Private', 10, 5, 2,  500.00, 'Maintenance'),
+(311, '103-A', 'ICU',          6,  1, 1, 2500.00, 'Occupied'),
+(312, '204-B', 'Private',      4,  2, 1,  800.00, 'Occupied'),
+(313, '303-C', 'General',      2,  3, 4,  350.00, 'Available'),
+(314, '403-D', 'Private',      1,  4, 1,  800.00, 'Occupied'),
+(315, '502-E', 'General',      9,  5, 4,  350.00, 'Available');
  
 INSERT INTO admissions VALUES
 (501, 1004, 101, 301, '2024-01-11', '2024-01-18', 'Acute Myocardial Infarction',    'Stable',   'Discharged on blood thinners'),
@@ -126,17 +123,6 @@ INSERT INTO admissions VALUES
 (509, 1008, 101, 301, '2024-03-22', NULL,          'Hypertensive Crisis',            'Critical', NULL),
 (510, 1002, 102, 311, '2024-03-28', NULL,          'Severe Migraine with Aura',      'Fair',     NULL);
 
-
-CREATE TABLE medications (
-    medication_id   INT PRIMARY KEY,
-    name            VARCHAR(100),
-    category        VARCHAR(100),
-    unit            VARCHAR(20),
-    stock_quantity  INT,
-    unit_price      DECIMAL(8,2),
-    manufacturer    VARCHAR(100)
-);
- 
 INSERT INTO medications VALUES
 (601, 'Aspirin',          'Analgesic / Antiplatelet', 'mg',  5000, 0.10,  'PharmaCo'),
 (602, 'Metoprolol',       'Beta Blocker',             'mg',  3000, 0.45,  'CardioMed'),
@@ -154,27 +140,7 @@ INSERT INTO medications VALUES
 (614, 'Albuterol',        'Bronchodilator',           'mcg', 2000, 1.80,  'RespiCo'),
 (615, 'Salbutamol',       'Bronchodilator',           'mcg', 1800, 1.60,  'RespiCo');
  
-
-
-    CREATE TABLE medical_records (
-    record_id       INT PRIMARY KEY,
-    patient_id      INT,
-    doctor_id       INT,
-    appointment_id  INT,
-    record_date     DATE,
-    chief_complaint VARCHAR(200),
-    diagnosis       VARCHAR(200),
-    treatment       VARCHAR(300),
-    bp_systolic     INT,
-    bp_diastolic    INT,
-    heart_rate      INT,
-    temperature     DECIMAL(4,1),
-    weight_kg       DECIMAL(5,1),
-    height_cm       DECIMAL(5,1),
-    notes           VARCHAR(300)
-);
- 
-INSERT INTO medical_records VALUES
+ INSERT INTO medical_records VALUES
 (801, 1001, 101, 401, '2024-01-08', 'Chest tightness',       'Atrial Fibrillation',        'EKG, Metoprolol prescribed',            130, 85, 92, 37.0, 68.5, 165.0, 'Referred for echocardiogram'),
 (802, 1002, 102, 402, '2024-01-09', 'Severe headache',       'Migraine with aura',         'MRI ordered, Levetiracetam increased',  120, 78, 74, 36.8, 82.0, 178.0, 'Reduce screen time'),
 (803, 1003, 104, 403, '2024-01-10', 'Annual checkup',        'Healthy - No findings',      'Routine blood work',                    118, 76, 68, 36.5, 58.0, 162.0, 'All normal'),
@@ -196,20 +162,6 @@ INSERT INTO medical_records VALUES
 (819, 1019, 104, 419, '2024-02-21', 'Routine teen checkup', 'Healthy adolescent',        'Flu vaccine administered',               108, 68, 76, 36.5, 52.0, 158.0, 'No concerns'),
 (820, 1020, 105, 420, '2024-02-22', 'Severe abdominal pain','Stage 4 Ovarian Cancer',    'Morphine for pain, palliative plan',     105, 65, 88, 37.5, 48.0, 155.0, 'Family counselled');
  
-
- CREATE TABLE staff (
-    staff_id        INT PRIMARY KEY,
-    first_name      VARCHAR(50),
-    last_name       VARCHAR(50),
-    role            VARCHAR(100),
-    department_id   INT,
-    phone           VARCHAR(20),
-    email           VARCHAR(100),
-    hire_date       DATE,
-    salary          DECIMAL(10,2),
-    shift           VARCHAR(10)
-);
- 
 INSERT INTO staff VALUES
 (1201, 'George',   'Hall',     'Hospital Administrator',  NULL, '555-6001', 'g.hall@hospital.com',     '2005-01-10', 110000.00, 'Morning'),
 (1202, 'Helen',    'Young',    'Receptionist',            NULL, '555-6002', 'h.young@hospital.com',    '2015-04-15',  42000.00, 'Morning'),
@@ -222,26 +174,6 @@ INSERT INTO staff VALUES
 (1209, 'Oscar',    'Morgan',   'Security Officer',        NULL, '555-6009', 'o.morgan@hospital.com',   '2020-10-12',  38000.00, 'Night'),
 (1210, 'Paula',    'Bell',     'Janitor Supervisor',      NULL, '555-6010', 'p.bell@hospital.com',     '2012-03-28',  35000.00, 'Morning');
 
-
-CREATE TABLE billing (
-    bill_id         INT PRIMARY KEY,
-    patient_id      INT,
-    admission_id    INT,
-    appointment_id  INT,
-    bill_date       DATE,
-    consultation_fee DECIMAL(10,2),
-    room_charges    DECIMAL(10,2),
-    medication_cost DECIMAL(10,2),
-    lab_test_cost   DECIMAL(10,2),
-    surgery_cost    DECIMAL(10,2),
-    total_amount    DECIMAL(10,2),
-    insurance_covered DECIMAL(10,2),
-    amount_paid     DECIMAL(10,2),
-    balance_due     DECIMAL(10,2),
-    payment_status  VARCHAR(20),  -- Paid, Partial, Insurance Pending
-    payment_method  VARCHAR(50)
-);
- 
 INSERT INTO billing VALUES
 (1101, 1001, 508, 401, '2024-03-08', 500.00,  2400.00,  135.00,  450.00,    0.00,  3485.00, 2788.00,  697.00,    0.00, 'Paid',             'Insurance + Card'),
 (1102, 1002, 510, 402, '2024-03-28', 450.00,     0.00,  360.00,  800.00,    0.00,  1610.00, 1200.00,  410.00,    0.00, 'Paid',             'Insurance + Cash'),
@@ -264,21 +196,7 @@ INSERT INTO billing VALUES
 (1119, 1019, NULL,419, '2024-02-21', 150.00,     0.00,    0.00,   80.00,    0.00,   230.00,  184.00,   46.00,    0.00, 'Paid',             'Insurance'),
 (1120, 1020, 507, 420, '2024-02-22', 500.00,     0.00,  150.00,  600.00,    0.00,  1250.00,  875.00,  375.00,    0.00, 'Insurance Pending', 'Medicare');
  
- 
- CREATE TABLE lab_tests (
-    test_id         INT PRIMARY KEY,
-    patient_id      INT,
-    doctor_id       INT,
-    test_name       VARCHAR(100),
-    test_date       DATE,
-    result          VARCHAR(200),
-    normal_range    VARCHAR(100),
-    status          VARCHAR(20),  -- Pending, Completed, Abnormal
-    lab_technician  VARCHAR(100),
-    notes           VARCHAR(200)
-);
- 
-INSERT INTO lab_tests VALUES
+ INSERT INTO lab_tests VALUES
 (901, 1001, 101, 'EKG',                    '2024-01-08', 'Irregular rhythm, AF pattern',    'Regular sinus rhythm',      'Abnormal',  'Tech A. Ray',    'Atrial fibrillation confirmed'),
 (902, 1001, 101, 'Lipid Panel',            '2024-01-08', 'LDL: 142, HDL: 38, TG: 210',     'LDL<100, HDL>40, TG<150',   'Abnormal',  'Tech A. Ray',    'High LDL and triglycerides'),
 (903, 1002, 102, 'Brain MRI',              '2024-01-09', 'No lesions, mild cortical thinning','Normal structure',         'Completed', 'Tech B. Scan',   'Migraine-consistent findings'),
@@ -295,19 +213,10 @@ INSERT INTO lab_tests VALUES
 (914, 1016, 101, 'Troponin I',             '2024-02-14', '0.04 ng/mL',                      '<0.04 ng/mL',               'Abnormal',  'Tech C. Lab',    'Borderline elevated, monitoring'),
 (915, 1018, 108, 'Pre-op Blood Work',      '2024-02-20', 'All values normal',               'Within ranges',             'Completed', 'Tech C. Lab',    'Cleared for surgery'),
 (916, 1020, 105, 'CA-125 Tumor Marker',    '2024-02-22', '1840 U/mL',                       '<35 U/mL',                  'Abnormal',  'Tech F. Onco',   'Significantly elevated, stage 4'),
-(917, 1004, 101, 'INR/PT',                 '2024-02-28', 'INR: 2.4',                        '2.0 – 3.0 therapeutic',     'Completed', 'Tech C. Lab',    'Within therapeutic range on Warfarin'),
+(917, 1004, 101, 'INR/PT',                 '2024-02-28', 'INR: 2.4',                        '2.0 ï¿½ 3.0 therapeutic',     'Completed', 'Tech C. Lab',    'Within therapeutic range on Warfarin'),
 (918, 1007, 109, 'Patch Test',             '2024-01-16', 'Positive: Nickel, Fragrance mix', 'Negative',                  'Abnormal',  'Tech J. Derm',   'Allergens identified'),
 (919, 1017, 109, 'Liver Function Test',    '2024-02-19', 'ALT:32, AST:28, ALP:75',         'ALT<40, AST<40',            'Completed', 'Tech C. Lab',    'Normal, safe to start Isotretinoin'),
 (920, 1008, 101, 'Echocardiogram',         '2024-03-22', 'EF: 45%, mild LV dysfunction',   'EF >55%',                   'Abnormal',  'Tech B. Scan',   'Hypertensive cardiomyopathy suspected');
  
  
  
-
- 
-
-
- 
-		  
-		  
-
-
