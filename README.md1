@@ -1,0 +1,47 @@
+# SQL Server Hospital Management Database
+
+## Overview
+
+This project is a Hospital Management Database developed using Microsoft SQL Server.
+
+The project demonstrates both SQL Server Development and Database Administration concepts through a real-world hospital scenario.
+
+
+## Features
+
+- Database Design
+- Table Relationships
+- Constraints
+- CRUD Operations
+- Joins
+- Common Table Expressions (CTEs)
+- Window Functions
+- Set Operators
+- Views
+- Stored Procedures
+- User Defined Functions
+- Triggers
+- Users and Roles
+- Permissions
+- Indexes
+- Transactions
+- Error Handling 
+- Backup and Recovery
+- Performance Tuning
+
+## Technologies
+
+- Microsoft SQL Server 2022 Express
+- SQL Server Management Studio (SSMS)
+- Visual Studio Code
+- Git & GitHub
+
+## Project Structure & Documentation
+
+Each directory contains dedicated documentation for its scripts:
+
+- 📂 **`administration/`** – Scripts for backups, DB restores, and maintenance. See [`administration/README.md`](./administration/) for walkthroughs.
+- 📂 **`database/`** – DDL scripts, table definitions, and constraints. See [`database/README.md`](./database/) for schema details.
+- 📂 **`programming/`** – Stored procedures, triggers, and user-defined functions (UDFs). See [`programming/README.md`](./programming/) for business logic.
+- 📂 **`queries/`** – Complex analytics, CTEs, window functions, and views. See [`queries/README.md`](./queries/) for reporting queries.
+- 📂 **`docs/`** – Architectural diagrams (ERD) and execution screenshots.
