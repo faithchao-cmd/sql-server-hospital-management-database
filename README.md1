@@ -45,7 +45,7 @@ Each directory contains dedicated documentation for its scripts:
 - 📂 **`programming/`** – Stored procedures, triggers, and user-defined functions (UDFs). See [`programming/README.md`](./programming/) for business logic.
 - 📂 **`queries/`** – Complex analytics, CTEs, window functions, and views. See [`queries/README.md`](./queries/) for reporting queries.
 - 📂 **`docs/`** –  execution screenshots.
-- All in README.md folder.
+- All in Hospital-DB.md folder.
 
 Prerequisites & How to Run
 
