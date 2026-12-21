@@ -60,3 +60,5 @@ Download the Script: Clone this repository or download the .sql project script t
 Open SSMS: Launch SQL Server Management Studio and connect to your local SQL Server instance.
 Open the File: Press Ctrl + O (or go to File -> Open -> File) and select the .sql script from this repository.
 Execute: Click the Execute button (or press F5) in the top toolbar to run the script. This will automatically create the database, tables, views, stored procedures, and triggers.
+
+Note: All records shown in my lab environment are 100% synthetic mock data.
